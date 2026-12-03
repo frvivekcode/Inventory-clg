@@ -11,7 +11,7 @@ import {
   XCircle,
 } from "lucide-react";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "http://https://zmart-backend-i711.onrender.com/api";
 
 function Inventory() {
   const [products, setProducts] = useState([]);
