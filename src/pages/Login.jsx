@@ -29,7 +29,7 @@ function Login() {
 
     try {
       const response = await fetch(
-        "http://https://zmart-backend-i711.onrender.com/api/auth/login",
+        "https://zmart-backend-i711.onrender.com/api/auth/login",
         {
           method: "POST",
           headers: {

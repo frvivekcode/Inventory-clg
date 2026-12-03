@@ -6,7 +6,7 @@ import ProductTable from "../components/products/ProductTable.jsx";
 import ProductFilters from "../components/products/ProductFilters.jsx";
 import ProductModal from "../components/products/ProductModal.jsx";
 
-const API_URL = "http://https://zmart-backend-i711.onrender.com/api";
+const API_URL = "https://zmart-backend-i711.onrender.com/api";
 
 function Products() {
   const [products, setProducts] = useState([]);

@@ -31,7 +31,7 @@ function Dashboard() {
         const token = localStorage.getItem("token");
 
         const response = await fetch(
-          "http://https://zmart-backend-i711.onrender.com/api/dashboard",
+          "https://zmart-backend-i711.onrender.com/api/dashboard",
           {
             method: "GET",
             headers: {
